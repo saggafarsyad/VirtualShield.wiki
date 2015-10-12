@@ -35,3 +35,11 @@ On Arduino IDE, click menu **File > Examples > VirtualShield > Internet/Location
 ## 5. Pairing Bluetooth
 
 ## 6. Setting Up Shields
+### Internet Shield
+Internet Shield can send data via HTTP Protocol. Set the proper **URL** to your endpoint and **HTTP Method**. GET and POST is currently supported method.
+
+### Location Shield
+Set the **Send Period** to send Location (latitude, longitude) data every certain amount of period. For example, the default value is 10000 millis (10 second), so Shield will send Location data every 10 second.
+
+### Accelerometer Shield
+Set the **Send Period** to send Accelerometer (x,y,z) data every certain amount of period. For example, the default value is 100 milliseconds, so Shield will send accelerometer data every 100 milliseconds.
