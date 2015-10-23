@@ -13,8 +13,8 @@ VirtualShield is a prototyping toolkit for Arduino. The toolkit use your Android
 * Run in background
 
 ## Download
-* [VirtualShield for Android](/)
-* [VirtualShield Library for Arduino](/)
+* [VirtualShield Apps for Android](/)
+* [VirtualShield Library for Arduino](https://github.com/saggafarsyad/VirtualShield/archive/master.zip)
 
 ## Feedback
 Please kindly fill the feedback [here](https://docs.google.com/forms/d/1GNHjTemEVjWcYnfhEpWde8X-b3a8A2DTP0hBY57nzf8/viewform) to help improve the toolkit.
