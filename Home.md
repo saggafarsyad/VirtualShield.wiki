@@ -1,7 +1,20 @@
 Welcome to the VirtualShield Wiki!
 
-VirtualShield is a IoT prototyping toolkit based on Android smartphone. The toolkit can help you prototype 'things' just using your Android smartphone as Shield replacement so you can focus on the main purpose of your 'things'. This toolkit aim to less prototyping cost and codes. 
+VirtualShield is a prototyping toolkit for Arduino. The toolkit use your Android device to act like Arduino Shield and sensors, such as sending data to Middleware or getting location data. The toolkit can help you learn Arduino with less cost and less code.
 
-The toolkit consist of Android app (will be released soon) and Arduino programming library
+## Requirements
+* Arduino board/modules
+* Android device with Bluetooth support
+* Bluetooth module with baud rate 115200 (I recommend HC-05 module)
 
-Let's get started create 'things'!
+## Feature
+* Internet Shield, send data to your web service
+* Sensor Shield, use Android sensors. Only Accelerometer and Location sensor is currently available
+* Run in background
+
+## Download
+* [VirtualShield for Android](/)
+* [VirtualShield Library for Arduino](/)
+
+## Feedback
+Please kindly fill the feedback [here](https://docs.google.com/forms/d/1GNHjTemEVjWcYnfhEpWde8X-b3a8A2DTP0hBY57nzf8/viewform) to help improve the toolkit.
