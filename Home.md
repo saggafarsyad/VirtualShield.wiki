@@ -12,9 +12,5 @@ VirtualShield is a prototyping toolkit for Arduino. The toolkit use your Android
 * Sensor Shield, use Android sensors. Only Accelerometer and Location sensor is currently available
 * Run in background
 
-## Download
-* [VirtualShield Apps for Android](/)
-* [VirtualShield Library for Arduino](https://github.com/saggafarsyad/VirtualShield/archive/master.zip)
-
 ## Feedback
 Please kindly fill the feedback [**here**](https://docs.google.com/forms/d/1GNHjTemEVjWcYnfhEpWde8X-b3a8A2DTP0hBY57nzf8/viewform) to help me improve the toolkit.
