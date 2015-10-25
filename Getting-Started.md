@@ -4,9 +4,8 @@
 3. Android smartphone
 4. VirtualShield toolkit
 
-> **IMPORTANT!**  
-> You'll need to set the Bluetooth module's baud rate at 115200.
-> If you're using Bluetooth HC-05, you can take a look at [this tutorial](http://www.instructables.com/id/Modify-The-HC-05-Bluetooth-Module-Defaults-Using-A/)  
+### Setting up Bluetooth
+By default, Bluetooth modules baud rate is set at 9600bps. This tookit needs the Bluetooth module to run at baud rate **115200bps**. If you're using Bluetooth HC-05, you can take a look at [this tutorial](http://www.instructables.com/id/Modify-The-HC-05-Bluetooth-Module-Defaults-Using-A/)  
 
 ### Tested Hardware  
 I make prototype using **Arduino Uno R3**, **Bluetooth HC-05 Module** and **Jelly Bean/Lollipop Android smartphone and tablet**. Go to [Tested Hardware page](https://github.com/saggafarsyad/VirtualShield/wiki/Tested-Devices) to see more.
