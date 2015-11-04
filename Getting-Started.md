@@ -11,9 +11,10 @@ By default, Bluetooth modules baud rate is set at 9600bps. This tookit needs the
 I make prototype using **Arduino Uno R3**, **Bluetooth HC-05 Module** and **Jelly Bean/Lollipop Android smartphone and tablet**. Go to [Tested Hardware page](https://github.com/saggafarsyad/VirtualShield/wiki/Tested-Devices) to see more.
 
 ## 2. Installation
-Clone the [**repository**](https://github.com/saggafarsyad/VirtualShield) to Arduino's library folder. You can find it on **Documents/Arduino/libraries**. 
+a. Get the app on [**Google Play**](https://play.google.com/store/apps/details?id=com.saggafarsyad.virtualshield)  
+b. Clone the [**repository**](https://github.com/saggafarsyad/VirtualShield) to Arduino's library folder. You can also download the [**library**](https://github.com/saggafarsyad/VirtualShield/zipball/master) here. 
 
-The VirtualShield app for Android is included in repository. Go to **app** folder, copy **VirtualShield.apk** to your Android device and install. 
+[Read this guide on how to install Arduino library](https://www.arduino.cc/en/Guide/Libraries)
  
 ## 3. Wiring
 a. Bluetooth TX Pin to Arduino RX Pin (pin 13)
